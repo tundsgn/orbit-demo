@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="glass" data-mode="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#f4f5fa" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <title>Orbit — AI Assistant</title>
+    <script>
+      // apply saved theme before first paint (no flash)
+      try {
+        var s = JSON.parse(localStorage.getItem('orbit.prefs') || '{}');
+        var m = s.mode || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.dataset.mode = m;
+        document.documentElement.dataset.theme = s.theme || 'glass';
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="./assets/index-16UatjIh.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-_JJjNzLH.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
